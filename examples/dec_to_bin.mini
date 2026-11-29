@@ -1,0 +1,15 @@
+dec = 1500;
+bin = "";
+
+while dec > 0 {
+    prev_dec = dec;
+    dec = dec / 2;
+    rem = prev_dec - (2 * dec);
+    if rem == 1 {
+        bin = "1" + bin;
+    } else {
+        bin = "0" + bin;
+    }
+}
+
+print("0b" + bin);
